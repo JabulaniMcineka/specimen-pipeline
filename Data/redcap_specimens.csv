@@ -1,0 +1,9 @@
+project_id,record,event,specimen_id,qr_code,collection_date,collected_by,sample_type_code,clinic,visit_no
+1,P001,visit_1,ABC001,QR001,2024-01-10,Nurse A,EDT1,Site A,1
+1,P001,visit_1,ABC002,QR002,2024-01-10,Nurse A,EDTA,Site A,1
+1,P002,visit_1,ABC003,QR003,2024-01-11,Nurse B,EDT1,Site B,1
+1,P002,visit_1,ABC004,,2024-01-11,Nurse B,EDT2,Site B,1
+1,P003,visit_2,ABC005,QR005,,Nurse C,EDTA,Site A,2
+1,P003,visit_2,ABC006,QR006,2024-01-12,Nurse C,EDT1,Site A,2
+1,P004,visit_1,ABC007,QR007,2024-01-13,,EDT2,Site C,1
+1,P004,visit_1,ABC008,QR008,2024-01-13,Nurse D,EDTA,Site C,1

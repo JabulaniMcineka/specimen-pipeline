@@ -1,0 +1,9 @@
+project_id,record,event,field_name,value
+1,P001,visit_1,dob,1990-03-15
+1,P001,visit_1,sex,M
+1,P002,visit_1,dob,1985-07-22
+1,P002,visit_1,sex,F
+1,P003,visit_2,dob,1992-11-01
+1,P003,visit_2,sex,F
+1,P004,visit_1,dob,1978-04-10
+1,P004,visit_1,sex,M
